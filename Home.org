@@ -1,3 +1,7 @@
 #+title: FLOSS Friends Channel Wiki
 
 Welcome to the channel wiki!
+
+* First Things First
+
+Before anything else, read the [[https://github.com/flossfriends/channel/wiki/Code-of-Conduct][channel Code of Conduct]]. It covers the basic rules that we're all held to as part of FLOSS Friends.
