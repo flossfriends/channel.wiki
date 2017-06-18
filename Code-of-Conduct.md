@@ -24,6 +24,8 @@ The following is prohibited and will result in disciplinary action at the discre
 * Disclosing personal or identifying information about a user without their consent
 * Repeatedly asking for personal and/or identifying information about a user
 
-While it's not by any means a rule or a requirement, it's very much appreciated if all users try to stick to *metric* units and the *YYYY-MM-DD* format.
+Notes:
 
-All languages are welcome in FLOSS Friends.
+* While it's not by any means a rule or a requirement, it's very much appreciated if all users try to stick to *metric* units and the *YYYY-MM-DD* format.
+* All languages are welcome in FLOSS Friends.
+* Off topic discussion is welcome
