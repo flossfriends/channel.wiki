@@ -1,7 +1,3 @@
-# FLOSS Friends Code of Conduct
-
-Last updated: 2017-06-18
-
 FLOSS Friends aims to provide a safe, laid-back environment in which newcomers and experienced geeks alike can discuss programming, [free software](http://www.fsf.org/about/what-is-free-software) and tech in general. In order to ensure that this channel remains a welcoming place to all, we've laid out this code of conduct for channel participants. Please read it carefully so that you understand the expectations and culture of the channel.
 
 The golden rules are:
