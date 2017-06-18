@@ -28,4 +28,4 @@ Notes:
 
 * While it's not by any means a rule or a requirement, it's very much appreciated if all users try to stick to *metric* units and the *YYYY-MM-DD* format.
 * All languages are welcome in FLOSS Friends.
-* Off topic discussion is welcome
+* Off topic discussion is allowed.
