@@ -2,4 +2,4 @@ FLOSS Friends is an IRC/Matrix room that aims to provide a welcoming, safe, non-
 
 Please read our [[Code of Conduct]] !
 
-[Link](riot.im/app/#/room/#flossfriends:matrix.org) to join the channel (no account required!)
+[Link to join](riot.im/app/#/room/#flossfriends:matrix.org) (no account required!)
