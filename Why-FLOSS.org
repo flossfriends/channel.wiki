@@ -1,0 +1,23 @@
+#+title: Why FLOSS?
+
+* Changes
+
+** Bugfixes
+
+** Feature Requests
+
+** Abandoned Projects
+
+* Trust
+
+** No Black Boxes
+
+** Compile It Yourself
+
+* Customization
+
+** More Customization
+
+** Better Modding/Plugin APIs
+
+** Edit the Code
