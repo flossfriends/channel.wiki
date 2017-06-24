@@ -4,6 +4,8 @@
 
 ** Bugfixes
 
+Add Linus's Law: "given enough eyeballs, all bugs are shallow"
+
 ** Feature Requests
 
 ** Abandoned Projects
