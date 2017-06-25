@@ -4,7 +4,11 @@
 
 ** Bugfixes
 
-Add Linus's Law: "given enough eyeballs, all bugs are shallow"
+Software will always have bugs. Fixing them, however, can be easier. Linus Torvalds made a useful point about this:
+
+#+BEGIN_QUOTE
+Given enough eyeballs, all bugs are shallow.
+#+END_QUOTE
 
 ** Feature Requests
 
