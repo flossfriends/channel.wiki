@@ -6,7 +6,7 @@
 
 * Listening
 
-[[http://www.codenewbie.org/][The CodeNewbie Podcast.]] A huge inspiration on claiire's end for FLOSS Friends. Saron discusses tech concepts with a diverse range of interviewees in an approachable way. Her podcast is engaging even if you're experienced. 
+[[http://www.codenewbie.org/][The CodeNewbie Podcast.]] A huge inspiration on claiire's end for FLOSS Friends. Saron discusses tech concepts with a diverse range of interviewees in an approachable way and ties in social factors. Her podcast is engaging even if you're already knowledgeble about an episode topic.
 
 * Viewing
 
