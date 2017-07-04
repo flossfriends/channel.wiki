@@ -10,7 +10,7 @@ The golden rules are:
 
 Please *do not*:
 
-+ Assume pronouns. Just ask, and use "they" if you aren't sure!
++ Assume pronouns. Just ask, and use "they" if you aren't sure! (for example, don't call someone 'he' if you aren't sure they're male)
 + Belittle a user for their choice of operating system, text editor, programming language/paradigm, etc.
 + Belittle a user for their level of experience with tech.
 + Belittle a user for their level of experience with english.
